@@ -616,10 +616,10 @@ github.com/pulumi/pulumi-terraform-bridge/v3 v3.145.0 h1:AeU8otpKOWEGfiZy0NrRQZK
 github.com/pulumi/pulumi-terraform-bridge/v3 v3.145.0/go.mod h1:cr/FWh6G+bpp0i2YtpRewgWa9sEmZJXVzTjQdlsrjAM=
 github.com/pulumi/pulumi-yaml v1.41.0 h1:CO+Mgww9NhczXveJm6vjQm9QH17TXgt5kY3x9IHGNKM=
 github.com/pulumi/pulumi-yaml v1.41.0/go.mod h1:5QUvFb3BUS9GL6R619mte4CYgEjR/WSTqYn5RRWxZes=
-github.com/pulumi/pulumi/pkg/v3 v3.280.0 h1:Wv3di3DGxGh7b98GkLueEROkFif3pzUoqzJ5zeSxoOU=
-github.com/pulumi/pulumi/pkg/v3 v3.280.0/go.mod h1:RDDZwRt3uJXPHmqZ+WO0SxJleB/P4IjIeM+dSljhpQ0=
-github.com/pulumi/pulumi/sdk/v3 v3.280.0 h1:wxyNaNXRfOZpbo2FRNuiKW4MIyE2n9/STZkNLUJ4M2o=
-github.com/pulumi/pulumi/sdk/v3 v3.280.0/go.mod h1:beyB2EV9X1drl6AaJp45NzMTZ7lml5xO2O0gRFe8W8o=
+github.com/pulumi/pulumi/pkg/v3 v3.281.0 h1:mqVpdWSzQpS59KD9dEleCyLWi6rCScXrPEb1rAjC2Uo=
+github.com/pulumi/pulumi/pkg/v3 v3.281.0/go.mod h1:hbCYCv5tNCjUJTSRojsDpbQrWfhWcsqfq7yRertTv+0=
+github.com/pulumi/pulumi/sdk/v3 v3.281.0 h1:8t+2bw3uvpk9aQksanfpDS38Y8EJMtarol8z3MUg9F8=
+github.com/pulumi/pulumi/sdk/v3 v3.281.0/go.mod h1:EFOJOk+eq/kCOcsYg8JGMVx4etQCJ1S3UyatCYrLOp8=
 github.com/pulumi/terraform-diff-reader v0.0.2 h1:kTE4nEXU3/SYXESvAIem+wyHMI3abqkI3OhJ0G04LLI=
 github.com/pulumi/terraform-diff-reader v0.0.2/go.mod h1:sZ9FUzGO+yM41hsQHs/yIcj/Y993qMdBxBU5mpDmAfQ=
 github.com/pulumi/terraform-provider-xyz v0.0.3 h1:2nQdrwL/w4DcC66qs+UB6aIno8aLWTnE5Rp0l3PtgPg=
