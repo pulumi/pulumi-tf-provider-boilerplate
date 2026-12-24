@@ -3,7 +3,7 @@ module github.com/pulumi/pulumi-xyz/provider
 go 1.26.10
 
 require (
-	github.com/pulumi/pulumi-terraform-bridge/v3 v3.145.0
+	github.com/pulumi/pulumi-terraform-bridge/v3 v3.146.0
 	github.com/pulumi/pulumi/pkg/v3 v3.283.0
 	github.com/pulumi/terraform-provider-xyz v0.0.3
 )

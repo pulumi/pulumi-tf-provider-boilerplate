@@ -610,8 +610,8 @@ github.com/pulumi/pulumi-hcl v0.21.1 h1:sfjA9Wyhm9islQfrpYvuApZjwcXWrzGwMEuTQoQl
 github.com/pulumi/pulumi-hcl v0.21.1/go.mod h1:+OxjwV4JYsWwcxBPnUg4Zw3/d4pqSGYyws3V1chUB7k=
 github.com/pulumi/pulumi-java v1.41.0 h1:dzxU2t6b/l9oR0CHHFz4SaK0r3qWn5Eo7w2s34mxV7A=
 github.com/pulumi/pulumi-java v1.41.0/go.mod h1:6AJUIFikZDe6gM4lTck+xhjessxkWovIplungnfFbtE=
-github.com/pulumi/pulumi-terraform-bridge/v3 v3.145.0 h1:AeU8otpKOWEGfiZy0NrRQZK+2ZCiq4p7X0Zj9K4CA8g=
-github.com/pulumi/pulumi-terraform-bridge/v3 v3.145.0/go.mod h1:cr/FWh6G+bpp0i2YtpRewgWa9sEmZJXVzTjQdlsrjAM=
+github.com/pulumi/pulumi-terraform-bridge/v3 v3.146.0 h1:Nh4HXHBuv1aiGcHuP0yAdeEo/ydWB2kPuZiNi8HmnYk=
+github.com/pulumi/pulumi-terraform-bridge/v3 v3.146.0/go.mod h1:O5sXUsfvxX89v4AuXf+l2NBxym70Lob974gVTv0ndy0=
 github.com/pulumi/pulumi-yaml v1.41.1 h1:aieSXQrGd9xNME3LHMfN5S+wt3JUdkJtmgSB8Y3SziQ=
 github.com/pulumi/pulumi-yaml v1.41.1/go.mod h1:hCdB/bvgnfUdAPrsw4EGBT981Pq/t3PkAN+MXTh1JNA=
 github.com/pulumi/pulumi/pkg/v3 v3.283.0 h1:BeI/YhF0gBSs6EQG5C1oG6CGHdDQUQLb8C5yE3s4xQY=
