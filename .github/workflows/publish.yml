@@ -71,7 +71,7 @@ jobs:
         private-key: ${{ steps.esc-secrets.outputs.PULUMI_PROVIDER_AUTOMATION_PRIVATE_KEY }}
         owner: ${{ github.repository_owner }}
     - name: Setup mise
-      uses: jdx/mise-action@409a78585f16b1cb5a75497118d8054c35839b01 # v5.6.2
+      uses: jdx/mise-action@c722c743dbd892aaee8cd40b27c07c71f159aa28 # v5.7.0
       env:
         MISE_FETCH_REMOTE_VERSIONS_TIMEOUT: 30s
       with:
@@ -149,7 +149,7 @@ jobs:
         sparse-checkout-cone-mode: false
         persist-credentials: false
     - name: Setup mise
-      uses: jdx/mise-action@409a78585f16b1cb5a75497118d8054c35839b01 # v5.6.2
+      uses: jdx/mise-action@c722c743dbd892aaee8cd40b27c07c71f159aa28 # v5.7.0
       env:
         MISE_FETCH_REMOTE_VERSIONS_TIMEOUT: 30s
         # The postinstall hook runs `mise deps`, which needs experimental features. With
@@ -169,7 +169,7 @@ jobs:
         # The publisher installs its own Node.js; this step only writes the npm registry config.
         registry-url: https://registry.npmjs.org
     - name: Publish Node.js SDK
-      uses: pulumi/pulumi-package-publisher@7ec360e8d9638717034579a39b143f0dadc20b74 # v0.3.0
+      uses: pulumi/pulumi-package-publisher@v0.3.0
       with:
         sdk: nodejs
         version: ${{ inputs.version }}
@@ -210,7 +210,7 @@ jobs:
         export-environment-variables: "false"
         pulumi-access-token: ${{ steps.esc-auth.outputs.pulumi-access-token }}
     - name: Setup mise
-      uses: jdx/mise-action@409a78585f16b1cb5a75497118d8054c35839b01 # v5.6.2
+      uses: jdx/mise-action@c722c743dbd892aaee8cd40b27c07c71f159aa28 # v5.7.0
       env:
         MISE_FETCH_REMOTE_VERSIONS_TIMEOUT: 30s
         # The postinstall hook runs `mise deps`, which needs experimental features. With
@@ -224,7 +224,7 @@ jobs:
         cache: false
         install_args: vfox:version-fox/vfox-dotnet
     - name: Publish .NET SDK
-      uses: pulumi/pulumi-package-publisher@7ec360e8d9638717034579a39b143f0dadc20b74 # v0.3.0
+      uses: pulumi/pulumi-package-publisher@v0.3.0
       with:
         sdk: dotnet
         version: ${{ inputs.version }}
@@ -254,7 +254,7 @@ jobs:
         sparse-checkout-cone-mode: false
         persist-credentials: false
     - name: Setup mise
-      uses: jdx/mise-action@409a78585f16b1cb5a75497118d8054c35839b01 # v5.6.2
+      uses: jdx/mise-action@c722c743dbd892aaee8cd40b27c07c71f159aa28 # v5.7.0
       env:
         MISE_FETCH_REMOTE_VERSIONS_TIMEOUT: 30s
         # The postinstall hook runs `mise deps`, which needs experimental features. With
@@ -268,7 +268,7 @@ jobs:
         cache: false
         install_args: python
     - name: Publish Python SDK
-      uses: pulumi/pulumi-package-publisher@7ec360e8d9638717034579a39b143f0dadc20b74 # v0.3.0
+      uses: pulumi/pulumi-package-publisher@v0.3.0
       with:
         sdk: python
         version: ${{ inputs.version }}
@@ -327,7 +327,7 @@ jobs:
         private-key: ${{ steps.esc-secrets.outputs.PULUMI_PROVIDER_AUTOMATION_PRIVATE_KEY }}
         owner: ${{ github.repository_owner }}
     - name: Setup mise
-      uses: jdx/mise-action@409a78585f16b1cb5a75497118d8054c35839b01 # v5.6.2
+      uses: jdx/mise-action@c722c743dbd892aaee8cd40b27c07c71f159aa28 # v5.7.0
       env:
         MISE_FETCH_REMOTE_VERSIONS_TIMEOUT: 30s
       with:
@@ -370,7 +370,7 @@ jobs:
       pull-requests: write
     steps:
     - name: Clean up release labels
-      uses: pulumi/engineering-system/actions/release-by-pr-label@61097300269696b7bcaed754d91db87e3b4856b3d06c44e8e8bb89e6aa973b06 # v1.5.0
+      uses: pulumi/engineering-system/actions/release-by-pr-label@eabb8cc67ba3e55d254ba77261a89fbd9fb155c393c0f2b0ef0ee3e12e646848 # v1.4.0
       with:
         command: "clean-up-release-labels"
         repo: ${{ github.repository }}
